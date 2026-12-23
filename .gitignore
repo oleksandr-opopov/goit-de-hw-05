@@ -1,3 +1,6 @@
 .venv/
 __pycache__/
 *.zip
+*.egg-info/
+build/
+dist/

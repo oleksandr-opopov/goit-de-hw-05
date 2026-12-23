@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "goit-de-hw-05"
+version = "1.0.0"
+description = "IoT sensor monitoring on Apache Kafka"
+requires-python = ">=3.10"
+dependencies = ["kafka-python==3.0.13"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["goit_de_hw_05*"]
+
